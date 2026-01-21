@@ -1,0 +1,11 @@
+[ChatCipher]
+; IMPORTANT:
+; - Do NOT commit your real key to GitHub.
+; - Copy this file to ChatCipher.ini and set your own key.
+CipherKey=CHANGE_ME
+DefaultEncodeMode=UTF-8
+DefaultDecodeMode=Auto
+ShowTooltipOnStart=1
+InputMethod=Auto
+
+

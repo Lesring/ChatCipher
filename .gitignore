@@ -1,0 +1,16 @@
+# AutoHotkey / Windows
+Thumbs.db
+Desktop.ini
+
+# User config (contains secret key)
+ChatCipher.ini
+
+# Build outputs (if you compile to exe)
+*.exe
+*.zip
+
+# Logs / temp
+*.log
+*.tmp
+
+
